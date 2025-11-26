@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Compra - StreetWearX</title>
+
+<style>
+  body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background-color: black;
+    padding: 40px;
+    overflow-x: hidden;
+    animation: bgFade 1s ease forwards;
+    color: white;
+  }
+
+  @keyframes bgFade {
+    from { background-color: #000; }
+    to { background-color: #0a0a0a; }
+  }
+
+  img {
+    display: block;
+    margin: 0 auto 20px;
+    border-radius: 10px;
+    width: 250px;
+    animation: bounce 1s ease forwards;
+  }
+
+  @keyframes bounce {
+    0% { transform: translateY(-50px) scale(0.8); opacity: 0; }
+    50% { transform: translateY(10px) scale(1.05); opacity: 1; }
+    70% { transform: translateY(-5px) scale(0.95); }
+    100% { transform: translateY(0) scale(1); }
+  }
+
+  h1 {
+    color: purple;
+    font-size: 26px;
+    margin-top: 20px;
+    animation: fadeUp 1s ease forwards;
+    opacity: 0;
+  }
+
+  p {
+    color: #ccc;
+    margin-top: 15px;
+    font-size: 18px;
+    animation: fadeUp 1s ease forwards;
+    animation-delay: 0.5s;
+    opacity: 0;
+  }
+
+  @keyframes fadeUp {
+    to { opacity: 1; transform: translateY(0); }
+    from { opacity: 0; transform: translateY(20px); }
+  }
+
+  a {
+    display: inline-block;
+    margin-top: 30px;
+    padding: 15px 30px;
+    background-color: #111;
+    color: purple;
+    text-decoration: none;
+    border-radius: 12px;
+    font-size: 18px;
+    font-weight: bold;
+    border: 2px solid purple;
+    animation: fadeUp 1s ease forwards;
+    animation-delay: 1s;
+    opacity: 0;
+  }
+
+  a:hover {
+    background-color: purple;
+    color: black;
+    transform: scale(1.05);
+    transition: 0.3s;
+  }
+</style>
+</head>
+
+<body>
+  <img src="https://usagif.com/wp-content/uploads/2021/03/bike-emoji-3.gif" alt="Camiseta StreetWear">
+  <h1>🛒 Produto em entrega, obrigado pela compra!</h1>
+  <p>Em breve entraremos em contato para confirmar sua compra.</p>
+  <a href="index.html">Voltar à loja</a>
+</body>
+</html>

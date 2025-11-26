@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>StreetWearX - Moda Masculina</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Arial', sans-serif;
+    }
+
+    body {
+      background-color: black;
+      color: purple;
+    }
+
+    header {
+      background-color: purple;
+      color: black;
+      text-align: center;
+      padding: 20px;
+    }
+
+    header h1 {
+      font-size: 24px;
+      letter-spacing: 2px;
+    }
+
+    nav {
+      background-color: black;
+      text-align: center;
+      padding: 10px;
+    }
+
+    nav a {
+      color: purple;
+      text-decoration: none;
+      margin: 0 15px;
+      font-size: 16px;
+    }
+
+    nav a:hover {
+      color: #00bcd4;
+    }
+
+    .banner {
+      background-image: url(https://media.istockphoto.com/id/1182865499/pt/foto/empty-and-dangerous-looking-urban-back-alley-at-night-time-in-suburbs-hanoi.jpg?s=170667a&w=0&k=20&c=zK4AZJjGU2dBpQdjSIy-uphF_KlUvZJk0YCdSK5MTrU=);
+      background-size: cover;
+      background-position: center;
+      height: 200px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color:purple;
+      text-shadow: 1px 1px 4px black;
+      font-size: 26px;
+      font-weight: bold;
+    }
+
+    .produtos {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 15px;
+      padding: 20px;
+    }
+
+    .produto {
+      background-color: black;
+      border-radius: 10px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+      padding: 10px;
+      text-align: center;
+      transition: transform 0.2s ease;
+    }
+
+    .produto:hover {
+      transform: scale(1.05);
+    }
+
+    .produto img {
+      width: 100%;
+      border-radius: 10px;
+      height: 180px;
+      object-fit: cover;
+    }
+
+    .produto h3 {
+      margin: 10px 0 5px;
+    }
+
+    .produto p {
+      color: #777;
+      margin-bottom: 10px;
+    }
+
+    .btn {
+      background-color: #111;
+      color: white;
+      padding: 8px 12px;
+      border-radius: 5px;
+      text-decoration: none;
+      font-size: 14px;
+    }
+
+    .btn:hover {
+      background-color: #00bcd4;
+    }
+
+    footer {
+      background-color: #111;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 20px;
+    }
+    /* ANIMAÇÃO DO HEADER */
+header {
+  opacity: 0;
+  transform: translateY(-40px);
+  animation: slideDown 0.9s ease-out forwards;
+}
+
+@keyframes slideDown {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ANIMAÇÃO DO BANNER */
+.banner {
+  opacity: 0;
+  transform: scale(1.1);
+  animation: zoomIn 1s ease-out forwards;
+  animation-delay: 0.3s;
+}
+
+@keyframes zoomIn {
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+/* ANIMAÇÃO DO TEXTO SOBRE A LOJA */
+section {
+  opacity: 0;
+  transform: translateY(40px);
+  animation: fadeUp 1s ease forwards;
+  animation-delay: 0.7s;
+}
+
+@keyframes fadeUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>StreetWearX</h1>
+    <p>Estilo e atitude para o homem</p>
+  </header>
+
+  <nav>
+  <a href="index.html">Início</a>
+  <a href="produtos.html">Produtos</a>
+  <a href="contato.html">Contato</a>
+</nav>
+
+  <div class="banner">
+    Street 
+  </div>
+
+ <section style="padding: 20px; text-align: center; color: purple;">
+  <h2 style="margin-bottom: 15px; font-size: 22px;">Sobre a StreetWearX</h2>
+  <p style="font-size: 16px; line-height: 1.6;">
+    A StreetWearX nasceu para trazer estilo, autenticidade e atitude para quem vive a moda urbana.
+    Aqui você encontra peças modernas, confortáveis e com um visual único que combina com a sua personalidade.
+    Nosso objetivo é oferecer produtos de qualidade, com preços acessíveis e um atendimento direto e simples.
+    <br><br>
+    Seja bem-vindo à nossa loja.  
+    Sinta o estilo.  
+    <strong>Vista a sua essência.</strong>
+  </p>
+</section>
+
+  <footer>
+    <p>© 2025 StreetWearX | Todos os direitos reservados</p>
+  </footer>
+
+</body>
+</html>

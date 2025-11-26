@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>Checkout</title>
+<style>
+body {
+    font-family: Arial, sans-serif;
+    background: #0b0b0d;
+    color: white;
+    padding: 20px;
+}
+
+/* Botões de navegação */
+.nav-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.nav-buttons a {
+    background: #5a2aff;
+    padding: 12px 18px;
+    border-radius: 10px;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 16px;
+    transition: 0.3s;
+    box-shadow: 0 0 12px #5a2aff70;
+}
+
+.nav-buttons a:hover {
+    background: #784cff;
+    transform: scale(1.05);
+}
+
+/* Container */
+.container {
+    max-width: 500px;
+    margin: auto;
+    background: #17171c;
+    padding: 20px;
+    border-radius: 12px;
+    border: 1px solid #5a2aff;
+    box-shadow: 0 0 15px #5a2aff80;
+    animation: fadeSlideUp 0.5s ease-out forwards;
+    opacity: 0;
+    transform: translateY(25px);
+}
+
+/* Fade + slide */
+@keyframes fadeSlideUp {
+    0% { opacity: 0; transform: translateY(25px); }
+    100% { opacity: 1; transform: translateY(0); }
+}
+
+/* Campos aparecendo um por um */
+input, select, .pagamento-opcao, .metodo, button, h3, label {
+    animation: fadeIn 0.4s ease-out forwards;
+    opacity: 0;
+}
+
+/* Delays progressivos mais rápidos */
+label:nth-of-type(1) { animation-delay: 0.1s; }
+input:nth-of-type(1) { animation-delay: 0.2s; }
+label:nth-of-type(2) { animation-delay: 0.25s; }
+input:nth-of-type(2) { animation-delay: 0.35s; }
+label:nth-of-type(3) { animation-delay: 0.4s; }
+input:nth-of-type(3) { animation-delay: 0.5s; }
+label:nth-of-type(4) { animation-delay: 0.55s; }
+input:nth-of-type(4) { animation-delay: 0.65s; }
+h3 { animation-delay: 0.7s; }
+.pagamento-opcao { animation-delay: 0.75s; }
+button { animation-delay: 0.85s; }
+
+/* Keyframe fade suave */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* Campos e botões */
+h2 { text-align: center; color: #a683ff; }
+label { display: block; margin-top: 15px; margin-bottom: 5px; }
+input, select { width: 100%; padding: 10px; border-radius: 6px; border: none; background: #222; color: white; }
+.metodo { margin-top: 20px; padding: 15px; background: #111; border-left: 3px solid #5a2aff; border-radius: 10px; display: none; }
+button { width: 100%; padding: 15px; background: #5a2aff; color: white; font-size: 16px; border: none; border-radius: 10px; margin-top: 20px; cursor: pointer; }
+button:hover { background: #784cff; }
+</style>
+</head>
+<body>
+
+<div class="container">
+    <div class="nav-buttons">
+        <a href="index.html">🏠 Início</a>
+        <a href="produtos.html">🛒 Produtos</a>
+        <a href="contato.html">📞 Contato</a>
+    </div>
+
+    <h2>Finalizar Compra</h2>
+
+    <label>Nome Completo</label>
+    <input type="text" placeholder="Seu nome">
+
+    <label>Telefone</label>
+    <input type="text" placeholder="(DDD) 99999-9999">
+
+    <label>Email</label>
+    <input type="email" placeholder="seuemail@gmail.com">
+
+    <label>Endereço</label>
+    <input type="text" placeholder="Rua, número, bairro...">
+
+    <h3>Método de Pagamento</h3>
+    <div class="pagamento-opcao">
+        <label><input type="radio" name="pagamento" value="pix"> Pix</label>
+        <label><input type="radio" name="pagamento" value="cartao"> Cartão de Crédito</label>
+        <label><input type="radio" name="pagamento" value="boleto"> Boleto</label>
+    </div>
+
+    <div id="pix" class="metodo">
+        <p>Você escolheu pagar por Pix.</p>
+        <p>🎯 QR Code será gerado automaticamente no trabalho.</p>
+    </div>
+
+    <div id="cartao" class="metodo">
+        <label>Número do Cartão</label>
+        <input type="text" placeholder="0000 0000 0000 0000">
+        <label>Validade</label>
+        <input type="text" placeholder="MM/AA">
+        <label>CVV</label>
+        <input type="text" placeholder="***">
+    </div>
+
+    <div id="boleto" class="metodo">
+        <p>Boleto será gerado ao finalizar.</p>
+    </div>
+
+    <button id="finalizar">Finalizar Compra</button>
+
+<script>
+document.getElementById('finalizar').addEventListener('click', function() {
+    window.location.href = 'comprar.html';
+});
+</script>
+</div>
+
+<script>
+const opcoes = document.querySelectorAll("input[name='pagamento']");
+const metodos = document.querySelectorAll(".metodo");
+
+opcoes.forEach(op => {
+    op.addEventListener("change", () => {
+        metodos.forEach(div => div.style.display = "none");
+        document.getElementById(op.value).style.display = "block";
+    });
+});
+</script>
+
+</body>
+</html>

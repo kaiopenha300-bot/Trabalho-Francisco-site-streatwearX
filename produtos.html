@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Produtos - StreetWearX</title>
+  <style>
+  .produto {
+    opacity: 0;
+    transform: translateY(40px);
+    animation: slideUp 0.8s ease forwards;
+}
+
+/* atraso para cada item entrar em sequência */
+.produto:nth-child(1) { animation-delay: 0.1s; }
+.produto:nth-child(2) { animation-delay: 0.2s; }
+.produto:nth-child(3) { animation-delay: 0.3s; }
+.produto:nth-child(4) { animation-delay: 0.4s; }
+.produto:nth-child(5) { animation-delay: 0.5s; }
+.produto:nth-child(6) { animation-delay: 0.6s; }
+.produto:nth-child(7) { animation-delay: 0.7s; }
+
+@keyframes slideUp {
+    from {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background-color: black;
+      color: purple;
+    }
+
+    header {
+      background-color: purple;
+      color: black;
+      text-align: center;
+      padding: 20px;
+    }
+
+    nav {
+      background-color: black;
+      text-align: center;
+      padding: 10px;
+    }
+
+    nav a {
+      color: purple;
+      text-decoration: none;
+      margin: 0 15px;
+      font-size: 16px;
+    }
+
+    nav a:hover {
+      color: #00bcd4;
+    }
+
+    .produtos {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 15px;
+      padding: 20px;
+    }
+
+    .produto {
+      background-color: black;
+      border-radius: 10px;
+      padding: 10px;
+      box-shadow: 0 0 5px rgb(60, 0, 60);
+      text-align: center;
+      transition: 0.2s;
+    }
+
+    .produto:hover {
+      transform: scale(1.05);
+    }
+
+    .produto img {
+      width: 100%;
+      border-radius: 10px;
+      height: 180px;
+      object-fit: cover;
+    }
+
+    .btn {
+      display: inline-block;
+      background-color: #111;
+      color: white;
+      padding: 8px 12px;
+      border-radius: 5px;
+      text-decoration: none;
+      margin-top: 8px;
+    }
+
+    .btn:hover {
+      background-color: #00bcd4;
+    }
+
+    footer {
+      background-color: #111;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>StreetWearX</h1>
+    <p>Moda Masculina Urbana</p>
+  </header>
+
+  <nav>
+    <a href="index.html">Início</a>
+    <a href="produtos.html">Produtos</a>
+    <a href="contato.html">Contato</a>
+  </nav>
+
+  <!-- 🔥 LISTA DE PRODUTOS -->
+  <section class="produtos">
+
+    <div class="produto">
+      <img src="https://cf.shopee.com.br/file/e01397f39bdcca0c7905f6b773d4f912" alt="Camisas">
+      <h3>Camisas</h3>
+      <p>R$ 79,90 ~ R$ 150,00</p>
+      <a href="camisas.html" class="btn">ver mais</a>
+    </div>
+
+    <div class="produto">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTcWU1zDKn7TWwQTBv7k-TUztFRQtCojUMh8mk4E8_oaYIlwWQY6E4QqWw&s=10" alt="Tênis">
+      <h3>Tênis</h3>
+      <p>R$ 189,90 ~ R$ 399,99</p>
+      <a href="tenis.html" class="btn">ver mais</a>
+    </div>
+
+    <div class="produto">
+      <img src="https://img.freepik.com/fotos-premium/calca-jeans-dobrada-em-rolos-mentir-sobre-fundo-preto-calca-jeans-preta-e-azul-em-forma-de-rolos_221542-2885.jpg" alt="Calças">
+      <h3>Calças</h3>
+      <p>R$ 159,90</p>
+      <a href="calca.html" class="btn">ver mais</a>
+    </div>
+
+    <div class="produto">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRfS8TBvllikfgk_BfHessN29KaWG1-IobygV0jnkWGX0AHWk8cnpO65QRq&s=10" alt="Boné">
+      <h3>Bonés</h3>
+      <p>R$ 59,90</p>
+      <a href="bones.html" class="btn">ver mais</a>
+    </div>
+
+  </section>
+
+  <footer>
+    <p>© 2025 StreetWearX | Todos os direitos reservados</p>
+  </footer>
+
+</body>
+</html>
